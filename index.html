@@ -340,8 +340,13 @@
           </div>
 
           <div class="flex flex-col gap-1.5">
-            <label for="clientPhoneInput" class="text-xs text-pink-200/90">Телефон / комментарий:</label>
+            <label for="clientPhoneInput" class="text-xs text-pink-200/90">Телефон:</label>
             <input id="clientPhoneInput" type="tel" placeholder="+7 (999) 000-00-00" class="w-full rounded-xl bg-[#180812] border border-pink-400/45 px-3 py-2.5 text-sm text-pink-100 placeholder-pink-300/40 focus:outline-none focus:border-pink-400" />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="clientWishesInput" class="text-xs text-pink-200/90">Пожелания <span class="text-pink-300/65">(необязательно)</span>:</label>
+            <textarea id="clientWishesInput" rows="2" placeholder="Например: украшение с камнем, приду с подругой, вопросы к мастеру" class="w-full rounded-xl bg-[#180812] border border-pink-400/45 px-3 py-2 text-sm text-pink-100 placeholder-pink-300/40 focus:outline-none focus:border-pink-400 resize-none"></textarea>
           </div>
 
           <button type="button" id="toPrepaymentBtn" class="pink-btn pink-btn-primary rounded-2xl py-3 px-4 text-sm font-semibold w-full mt-1">
@@ -1057,6 +1062,7 @@
             <span class="text-amber-300 font-medium">Отправлено мастеру</span>
           </div>
           <div class="text-pink-200">${escapeHtml(b.serviceName)} (${escapeHtml(b.price)}) · Украшение: ${escapeHtml(b.jewelry || "Да")}</div>
+          ${b.wishes ? `<div class="text-pink-200/85">Пожелания: ${escapeHtml(b.wishes)}</div>` : ""}
           <div class="text-pink-300/80">Дунаева 10, салон Zevs (чёрная вывеска сбоку здания)</div>
           <button type="button" data-cancel-id="${b.id}" class="mt-1 text-[11px] text-pink-300 underline">Убрать из списка</button>
         </div>
@@ -1122,6 +1128,7 @@
     document.getElementById("confirmPaymentBtn").addEventListener("click", () => {
       const name = document.getElementById("clientNameInput").value.trim();
       const phone = document.getElementById("clientPhoneInput").value.trim();
+      const wishes = document.getElementById("clientWishesInput").value.trim();
       const bundle = computeBundle();
 
       const booking = {
@@ -1137,6 +1144,7 @@
         jewelry: state.jewelryChoice,
         clientName: name,
         phone,
+        wishes,
       };
       state.bookings.unshift(booking);
       saveBookings();
@@ -1154,6 +1162,7 @@
         <div>📅 Дата и время: <b>${escapeHtml(booking.dateLabel)} в ${escapeHtml(booking.time)}</b></div>
         <div>Прокол: <b>${escapeHtml(booking.serviceName)}</b> (${escapeHtml(booking.price)})</div>
         <div>Украшение: <b>${escapeHtml(booking.jewelry)}</b></div>
+        ${booking.wishes ? `<div>Пожелания: <b>${escapeHtml(booking.wishes)}</b></div>` : ""}
         <div>Предоплата: <b>500 ₽ (на проверке у мастера)</b></div>
       `;
       navigate("done");
