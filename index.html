@@ -362,23 +362,22 @@
           <i data-lucide="check" class="w-7 h-7 text-pink-200"></i>
         </div>
         <div class="space-y-1">
-          <h2 class="text-xl font-bold text-pink-100">Готово! ♡</h2>
-          <p class="text-sm text-pink-200">Ваша запись подтверждена! Жду вас по адресу:</p>
-          <p class="text-sm font-semibold text-pink-100 pt-1">г. Нижний Новгород, ул. Дунаева, 10</p>
+          <h2 class="text-xl font-bold text-pink-100">Запись подтверждена ♡</h2>
+          <p class="text-xs sm:text-sm text-pink-200">Жду Вас по адресу: <b>Дунаева 10, салон Zevs</b>, чёрная вывеска сбоку здания (вход отмечен на карте).</p>
         </div>
 
         <div id="doneDetailsBox" class="rounded-2xl bg-pink-950/45 border border-pink-400/35 p-3.5 text-xs text-left space-y-1.5 text-pink-100"></div>
 
-        <!-- Автоматическая инструкция по уходу -->
-        <div class="rounded-2xl bg-black/45 border border-pink-400/30 p-3.5 text-left space-y-2 text-xs text-pink-200/95">
-          <div class="font-semibold text-pink-100 flex items-center gap-1.5">
-            <i data-lucide="sparkles" class="w-4 h-4 text-pink-300"></i>
-            <span>Инструкция по уходу за проколом</span>
-          </div>
-          <p>• Обрабатывай прокол <b>2 раза в день</b> стерильным физраствором (NaCl 0,9%) и промакивай чистой бумажной салфеткой.</p>
-          <p>• Не крути украшение, не используй спирт, перекись и мази.</p>
-          <p>• Исключи баню, сауну, бассейн и солярий на первые 2–4 недели.</p>
-          <p>• Приходи на даунсайз через 3–6 недель, когда спадёт отёк.</p>
+        <div class="rounded-2xl bg-black/45 border border-pink-400/30 p-3.5 text-left space-y-2 text-xs text-pink-200/95 leading-relaxed">
+          <div class="font-semibold text-pink-100">Памятка перед визитом и уход</div>
+          <p>• В день прокола не рекомендуется пить кофе, алкогольные и энергетические напитки. Перед процедурой лучше перекусить.</p>
+          <p>• Ориентировочно сеанс займёт около 30 минут. Если планы изменятся — напишите мне <b>@akira9904</b>.</p>
+          <p>• Для обработки советую заранее приобрести <b>I WANT PIERCING Лосьон спрей 100 мл</b>:
+            <a href="https://www.wildberries.ru/catalog/593443972/detail.aspx?size=809363034" target="_blank" rel="noopener" class="underline text-pink-300">ссылка 1 (WB)</a> или
+            <a href="https://www.wildberries.ru/catalog/150339960/detail.aspx?targetUrl=MS&size=252080985" target="_blank" rel="noopener" class="underline text-pink-300">ссылка 2 (WB)</a>.
+            Также можно хлоргексидин и физраствор в аптеке (но лучше спрей).
+          </p>
+          <p class="text-pink-100 font-medium">• При отмене записи за 4 часа и более предоплата возвращается.</p>
         </div>
 
         <button type="button" data-nav="home" class="pink-btn pink-btn-primary rounded-2xl py-3 px-4 text-sm font-semibold w-full">
@@ -413,7 +412,7 @@
           <div class="rounded-2xl bg-pink-950/40 border border-pink-400/30 p-3 flex items-start justify-between gap-2">
             <div class="flex items-start gap-2">
               <i data-lucide="map-pin" class="w-4 h-4 text-pink-300 shrink-0 mt-0.5"></i>
-              <div><b>Адрес студии:</b><br />г. Нижний Новгород, ул. Дунаева, 10 (рядом с ТЦ «Этажи»)</div>
+              <div><b>Адрес студии:</b><br />Дунаева 10, салон Zevs, чёрная вывеска сбоку здания (рядом с ТЦ «Этажи»)</div>
             </div>
             <button type="button" id="copyAddressBtn" class="px-2.5 py-1 rounded-lg pink-btn text-[11px] shrink-0">Копировать</button>
           </div>
@@ -463,7 +462,7 @@
           Напиши мастеру напрямую в Telegram, чтобы уточнить анатомию прокола, подобрать украшение или задать любой вопрос.
         </p>
         <div class="rounded-xl bg-black/50 border border-pink-400/35 px-3 py-2 text-sm text-pink-100 font-medium">
-          @your_master_username
+          @akira9904
         </div>
         <button type="button" id="copyMasterBtn" class="pink-btn pink-btn-primary rounded-2xl py-2.5 px-4 text-sm font-semibold w-full">
           Скопировать контакт ♡
@@ -508,27 +507,43 @@
     const FAQ_ITEMS = [
       {
         q: "Как подготовиться к пирсингу?",
-        a: "Хорошо поешь за 1–2 часа до сеанса, выспись и не употребляй алкоголь за сутки до процедуры. Надень удобную одежду, которая не будет задевать место прокола."
-      },
-      {
-        q: "Больно ли это?",
-        a: "Сам прокол длится буквально 1–2 секунды и делается острой одноразовой иглой, поэтому ощущения быстрые и вполне терпимые. Всё проходит спокойно и бережно ♡"
+        a: "В день прокола не рекомендуется пить кофе, алкогольные и энергетические напитки. Перед процедурой лучше перекусить и выспаться. Ориентировочно сеанс займёт около 30 минут."
       },
       {
         q: "Как ухаживать за проколом?",
-        a: "Обрабатывай 2 раза в день физраствором (NaCl 0,9%), промакивай чистой бумажной салфеткой, не крути украшение и не используй спирт/перекись/мази. Первые 2–4 недели без бани, сауны, бассейна и солярия."
+        a: "Для обработки советую заранее приобрести спрей I WANT PIERCING (лосьон-спрей 100 мл): <a href=\"https://www.wildberries.ru/catalog/593443972/detail.aspx?size=809363034\" target=\"_blank\" rel=\"noopener\" class=\"underline text-pink-300\">ссылка 1 (WB)</a> или <a href=\"https://www.wildberries.ru/catalog/150339960/detail.aspx?targetUrl=MS&size=252080985\" target=\"_blank\" rel=\"noopener\" class=\"underline text-pink-300\">ссылка 2 (WB)</a>. Также можно хлоргексидин и физраствор в аптеке (но лучше спрей). Обрабатывайте 2 раза в день, не крутите украшение и исключите баню/бассейн/солярий на 2–4 недели."
+      },
+      {
+        q: "Больно ли это?",
+        a: "Сам прокол длится 1–2 секунды и делается иглами с идеальной японской заточкой для минимальной травматизации. Если волнуетесь, можете пригласить близкого человека для поддержки."
       },
       {
         q: "Есть ли противопоказания?",
-        a: "Простуда, повышенная температура, обострение хронических заболеваний, плохая свёртываемость крови, беременность и период лактации. Если сомневаешься — напиши мастеру на консультацию."
+        a: "Простуда, повышенная температура, обострение хронических заболеваний, плохая свёртываемость крови, беременность и период лактации. При сомнениях напишите @akira9904."
       },
       {
-        q: "Как работает предоплата 500 ₽?",
-        a: "Предоплата 500 ₽ закрепляет за тобой выбранное окошко и полностью входит в итоговую стоимость процедуры. После оплаты приходит подтверждение и точный адрес студии."
+        q: "Условия предоплаты 500 ₽ и отмены",
+        a: "Предоплата 500 ₽ закрепляет выбранное окошко и входит в стоимость процедуры. При отмене записи за 4 часа и более предоплата возвращается. Если планы изменились — напишите @akira9904."
       }
     ];
 
-    const TIME_SLOTS = ["11:00", "12:30", "14:00", "15:30", "17:00", "18:30", "20:00"];
+    const FULL_DAY_SLOTS = [
+      "11:00", "11:30", "12:00", "12:30", "13:00", "13:30", "14:00", "14:30",
+      "15:00", "15:30", "16:00", "16:30", "17:00", "17:30", "18:00", "18:30"
+    ];
+    const DECEMBER_SCHEDULE = {
+      "2026-12-08": ["12:30", "13:00", "13:30", "14:00", "17:30", "18:00"],
+      "2026-12-12": [
+        "11:00", "11:30",
+        "12:30", "13:00", "13:30", "14:00", "14:30", "15:00",
+        "16:30", "17:00", "17:30", "18:00", "18:30"
+      ],
+      "2026-12-15": FULL_DAY_SLOTS,
+      "2026-12-20": FULL_DAY_SLOTS,
+      "2026-12-22": FULL_DAY_SLOTS,
+      "2026-12-26": FULL_DAY_SLOTS,
+      "2026-12-30": FULL_DAY_SLOTS
+    };
     const WEEKDAYS = ["Вс", "Пн", "Вт", "Ср", "Чт", "Пт", "Сб"];
     const MONTHS = [
       "Январь", "Февраль", "Март", "Апрель", "Май", "Июнь",
@@ -634,21 +649,15 @@
     }
 
     function getCurrentMonthDates() {
-      const now = new Date();
-      const y = now.getFullYear();
-      const m = now.getMonth();
-      const lastDay = new Date(y, m + 1, 0).getDate();
-      const dates = [];
-      for (let d = now.getDate(); d <= lastDay; d++) {
-        const dt = new Date(y, m, d);
-        const dd = String(d).padStart(2, "0");
-        const mm = String(m + 1).padStart(2, "0");
-        dates.push({
-          iso: `${y}-${mm}-${dd}`,
+      const dates = Object.keys(DECEMBER_SCHEDULE).sort().map((iso) => {
+        const [y, mm, dd] = iso.split("-");
+        const dt = new Date(Number(y), Number(mm) - 1, Number(dd));
+        return {
+          iso,
           label: `${dd}.${mm} (${WEEKDAYS[dt.getDay()]})`,
-        });
-      }
-      return { monthTitle: `${MONTHS[m]} ${y}`, dates };
+        };
+      });
+      return { monthTitle: "Декабрь 2026", dates };
     }
 
     function setBookingStep(step) {
@@ -683,7 +692,8 @@
         state.bookings.filter((b) => b.date === state.selectedDate).map((b) => b.time)
       );
       const grid = document.getElementById("timesGrid");
-      grid.innerHTML = TIME_SLOTS.map((t) => {
+      const daySlots = DECEMBER_SCHEDULE[state.selectedDate] || FULL_DAY_SLOTS;
+      grid.innerHTML = daySlots.map((t) => {
         const isTaken = bookedTimes.has(t);
         if (isTaken) {
           return `<button type="button" disabled class="py-2.5 px-2 rounded-xl text-xs bg-black/30 border border-pink-400/15 text-pink-300/30 line-through cursor-not-allowed">${t}</button>`;
@@ -764,7 +774,7 @@
             <span class="text-emerald-300 font-medium">Подтверждена</span>
           </div>
           <div class="text-pink-200">${b.serviceName} (${b.price}) · Украшение: ${b.jewelry || "Да"}</div>
-          <div class="text-pink-300/80">г. Нижний Новгород, ул. Дунаева, 10</div>
+          <div class="text-pink-300/80">Дунаева 10, салон Zevs (чёрная вывеска сбоку здания)</div>
           <button type="button" data-cancel-id="${b.id}" class="mt-1 text-[11px] text-pink-300 underline">Отменить запись</button>
         </div>
       `).join("");
@@ -842,7 +852,7 @@
     });
 
     document.getElementById("copyAddressBtn").addEventListener("click", () => {
-      copyText("г. Нижний Новгород, ул. Дунаева, 10", "Адрес скопирован ♡");
+      copyText("Дунаева 10, салон Zevs (чёрная вывеска сбоку здания)", "Адрес скопирован ♡");
     });
 
     const openContact = () => document.getElementById("contactModal").classList.remove("hidden");
@@ -851,7 +861,7 @@
     document.getElementById("faqContactBtn").addEventListener("click", openContact);
     document.getElementById("closeContactModalBtn").addEventListener("click", closeContact);
     document.getElementById("copyMasterBtn").addEventListener("click", () => {
-      copyText("@your_master_username", "Ник мастера скопирован ♡");
+      copyText("@akira9904", "Ник мастера скопирован ♡");
     });
 
     document.querySelectorAll("#jewelryChoiceGroup [data-jewelry]").forEach((btn) => {
