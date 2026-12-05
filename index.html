@@ -20,6 +20,10 @@
       --pink-glow: rgba(255, 105, 180, 0.28);
     }
 
+    html {
+      font-size: 17.5px;
+    }
+
     * {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
@@ -176,7 +180,7 @@
         </div>
         <div class="min-w-0">
           <div class="font-semibold text-sm sm:text-base text-pink-100 truncate">Пирсинг мастер ♡</div>
-          <div class="text-[11px] text-pink-300/75">бот · г. Нижний Новгород</div>
+          <div class="text-xs text-pink-300/75">бот · г. Нижний Новгород</div>
         </div>
       </div>
       <div class="flex items-center gap-1.5 text-pink-300/80 text-xs">
@@ -204,8 +208,8 @@
         <div class="p-4 sm:p-5 flex flex-col gap-4">
           <div class="text-sm leading-relaxed text-pink-100/95 space-y-2">
             <p class="font-semibold text-base text-pink-200">Привет!</p>
-            <p class="text-[13px] text-pink-100/90">Здесь ты можешь ознакомиться с прайсом, выбрать украшения, записаться на процедуру (скидка 10% на 2-й и следующие проколы), прочитать памятку по уходу и найти ответы на частые вопросы.</p>
-            <p class="text-[13px] text-pink-200 pt-0.5">Буду рада воплотить твои идеи 🤍</p>
+            <p class="text-sm text-pink-100/90">Здесь ты можешь ознакомиться с прайсом, выбрать украшения, записаться на процедуру (скидка 10% на 2-й и следующие проколы), прочитать памятку по уходу и найти ответы на частые вопросы.</p>
+            <p class="text-sm text-pink-200 pt-0.5">Буду рада воплотить твои идеи 🤍</p>
           </div>
 
           <!-- Кнопки меню -->
@@ -250,13 +254,13 @@
             <i data-lucide="tag" class="w-5 h-5 text-pink-300"></i>
             <h1 class="text-lg font-semibold text-pink-100">Прайс-лист ♡</h1>
           </div>
-          <span class="text-[11px] text-pink-300/80">1 прокол / 2 прокола</span>
+          <span class="text-xs text-pink-300/80">1 прокол / 2 прокола</span>
         </div>
 
         <div id="priceCategoryTabs" class="flex flex-wrap gap-1.5"></div>
         <div id="priceListContainer" class="flex flex-col gap-2"></div>
 
-        <div class="rounded-2xl bg-pink-950/45 border border-pink-400/30 p-3.5 text-xs space-y-1.5 text-pink-200/95">
+        <div class="rounded-2xl bg-pink-950/45 border border-pink-400/30 p-3.5 text-sm space-y-1.5 text-pink-200/95">
           <p><b>Украшения из титана</b> не входят в стоимость — продаются отдельно <b>от 400 ₽</b>.</p>
           <p><b>Скидка 10%</b> на 2-й и следующие проколы за один сеанс — считается автоматически при записи.</p>
           <p>Для подтверждения записи требуется предоплата <b>500 ₽</b> (входит в стоимость).</p>
@@ -287,7 +291,7 @@
 
           <div class="rounded-2xl bg-pink-950/35 border border-pink-400/25 p-3 flex flex-col gap-2 mt-1">
             <div class="text-xs font-medium text-pink-200">Нет нужной даты? Встань в лист ожидания</div>
-            <p class="text-[11px] text-pink-300/80">Если кто-то отменит запись или появятся новые окошки — бот сразу напишет.</p>
+            <p class="text-xs text-pink-300/80">Если кто-то отменит запись или появятся новые окошки — бот сразу напишет.</p>
             <div class="flex gap-2">
               <input id="waitlistDateInput" type="date" class="flex-1 rounded-xl bg-[#180812] border border-pink-400/40 px-2.5 py-2 text-xs text-pink-100 focus:outline-none focus:border-pink-400" />
               <button type="button" id="waitlistSubmitBtn" class="pink-btn rounded-xl px-3 py-2 text-xs font-medium shrink-0">
@@ -317,7 +321,7 @@
           <div class="flex flex-col gap-1.5">
             <div class="flex items-center justify-between">
               <span class="text-xs text-pink-200/90">Выбор прокола <span class="text-pink-300/75">(можно несколько)</span>:</span>
-              <span class="text-[11px] text-pink-300 font-medium">−10% со 2-го</span>
+              <span class="text-xs text-pink-300 font-medium">−10% со 2-го</span>
             </div>
             <div id="bookingZoneTabs" class="flex flex-wrap gap-1.5 mb-1"></div>
             <div id="serviceMultiList" class="grid grid-cols-1 gap-1.5 max-h-52 overflow-y-auto pr-0.5"></div>
@@ -361,9 +365,9 @@
             <p class="text-pink-200/85">Для подтверждения записи переведи <b>500 ₽</b> по реквизитам мастера (сумма входит в стоимость процедуры):</p>
             <div class="rounded-xl bg-black/50 border border-pink-400/30 p-2.5 flex items-center justify-between gap-2">
               <code id="paymentDetailsCode" class="text-xs text-pink-100 break-all">СБП +7 (904) 044-16-46 · Альфа-Банк · Ангелина Ш.</code>
-              <button type="button" id="copyPaymentBtn" class="px-2.5 py-1.5 rounded-lg pink-btn text-[11px] shrink-0">Копировать</button>
+              <button type="button" id="copyPaymentBtn" class="px-2.5 py-1.5 rounded-lg pink-btn text-xs shrink-0">Копировать</button>
             </div>
-            <p class="text-[11px] text-pink-300/85 leading-relaxed" id="prepaySummaryLine"></p>
+            <p class="text-xs text-pink-300/85 leading-relaxed" id="prepaySummaryLine"></p>
           </div>
 
           <button type="button" id="confirmPaymentBtn" class="pink-btn pink-btn-primary rounded-2xl py-3 px-4 text-sm font-semibold w-full">
@@ -426,7 +430,7 @@
             <i data-lucide="gem" class="w-5 h-5 text-pink-300"></i>
             <h2 class="text-lg font-semibold text-pink-100">Украшения и работы ♡</h2>
           </div>
-          <span class="text-[11px] text-pink-300/80">титан от 400 ₽</span>
+          <span class="text-xs text-pink-300/80">титан от 400 ₽</span>
         </div>
 
         <div class="grid grid-cols-2 gap-2">
@@ -458,7 +462,7 @@
           Добрый день! Меня зовут Лина, я сертифицированный мастер по пирсингу с опытом работы с 2019 года. Провожу процедуры в уютной студии в центре города, рядом с ТЦ «Этажи».
         </p>
 
-        <div class="grid grid-cols-1 gap-2 text-xs text-pink-200/95">
+        <div class="grid grid-cols-1 gap-2.5 text-sm text-pink-200/95 leading-relaxed">
           <div class="rounded-2xl bg-pink-950/40 border border-pink-400/30 p-3"><b>Опыт и профессионализм:</b> с 2019 года помогаю клиентам безопасно и красиво воплощать их идеи.</div>
           <div class="rounded-2xl bg-pink-950/40 border border-pink-400/30 p-3"><b>Стерильность и безопасность:</b> все материалы и украшения проходят тщательную трехэтапную очистку, инструменты стерилизуются в сухожаре, а крафт-пакеты вскрываю при вас.</div>
           <div class="rounded-2xl bg-pink-950/40 border border-pink-400/30 p-3"><b>Качество:</b> работаю с иглами с идеальной японской заточкой для минимальной травматизации.</div>
@@ -477,16 +481,16 @@
                 <i data-lucide="map-pin" class="w-4 h-4 text-pink-300 shrink-0 mt-0.5"></i>
                 <div><b>Адрес студии:</b><br />Дунаева 10, салон Zevs, чёрная вывеска сбоку здания (рядом с ТЦ «Этажи»)</div>
               </div>
-              <button type="button" id="copyAddressBtn" class="px-2.5 py-1 rounded-lg pink-btn text-[11px] shrink-0">Копировать</button>
+              <button type="button" id="copyAddressBtn" class="px-2.5 py-1 rounded-lg pink-btn text-xs shrink-0">Копировать</button>
             </div>
             <!-- Если положишь фото входа entrance.jpg рядом с index.html, оно появится автоматически -->
             <img src="entrance.jpg" alt="Вход в салон Zevs" class="w-full rounded-xl border border-pink-400/25 object-cover max-h-44" onerror="this.style.display='none'" />
             <div class="grid grid-cols-2 gap-2">
-              <a href="https://yandex.ru/maps/?text=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%94%D1%83%D0%BD%D0%B0%D0%B5%D0%B2%D0%B0%2C%2010" target="_blank" rel="noopener" class="pink-btn rounded-xl py-2 px-2.5 text-[11px] font-medium flex items-center justify-center gap-1.5">
+              <a href="https://yandex.ru/maps/?text=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%94%D1%83%D0%BD%D0%B0%D0%B5%D0%B2%D0%B0%2C%2010" target="_blank" rel="noopener" class="pink-btn rounded-xl py-2 px-2.5 text-xs font-medium flex items-center justify-center gap-1.5">
                 <i data-lucide="map" class="w-3.5 h-3.5 text-pink-300"></i>
                 <span>Яндекс Карты</span>
               </a>
-              <a href="https://2gis.ru/n_novgorod/search/%D1%83%D0%BB.%20%D0%94%D1%83%D0%BD%D0%B0%D0%B5%D0%B2%D0%B0%2C%2010" target="_blank" rel="noopener" class="pink-btn rounded-xl py-2 px-2.5 text-[11px] font-medium flex items-center justify-center gap-1.5">
+              <a href="https://2gis.ru/n_novgorod/search/%D1%83%D0%BB.%20%D0%94%D1%83%D0%BD%D0%B0%D0%B5%D0%B2%D0%B0%2C%2010" target="_blank" rel="noopener" class="pink-btn rounded-xl py-2 px-2.5 text-xs font-medium flex items-center justify-center gap-1.5">
                 <i data-lucide="navigation" class="w-3.5 h-3.5 text-pink-300"></i>
                 <span>2ГИС</span>
               </a>
@@ -523,7 +527,7 @@
           <i data-lucide="calendar-heart" class="w-5 h-5 text-pink-300"></i>
           <h2 class="text-lg font-semibold text-pink-100">Мои записи ♡</h2>
         </div>
-        <div class="rounded-2xl bg-pink-950/35 border border-pink-400/25 p-3 text-[11px] text-pink-200/85">
+        <div class="rounded-2xl bg-pink-950/35 border border-pink-400/25 p-3 text-xs text-pink-200/85">
           Чтобы отменить запись и освободить окошко у мастера, используй кнопку <b>«Мои записи»</b> в чате бота. При отмене за 4 часа и более предоплата возвращается.
         </div>
         <div id="myBookingsList" class="flex flex-col gap-2.5"></div>
@@ -827,15 +831,15 @@
             <img src="${item.img}" alt="${escapeHtml(item.title)}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
             <div class="hidden flex flex-col items-center justify-center p-3 text-center gap-1.5">
               <span class="text-2xl text-pink-400/80">✦</span>
-              <span class="text-[10px] text-pink-300/65">Фото скоро появится</span>
+              <span class="text-xs text-pink-300/65">Фото скоро появится</span>
             </div>
           </div>
           <div class="p-2.5 flex flex-col gap-1.5 flex-1 justify-between">
             <div>
               <div class="text-xs font-semibold text-pink-100 leading-snug">${escapeHtml(item.title)}</div>
-              <div class="text-[10px] text-pink-300/80 mt-0.5 leading-snug">${escapeHtml(item.sub)}</div>
+              <div class="text-xs text-pink-300/80 mt-0.5 leading-snug">${escapeHtml(item.sub)}</div>
             </div>
-            <button type="button" data-gal-book="${item.serviceId}" class="pink-btn rounded-xl py-1.5 px-2 text-[11px] font-medium w-full mt-1">
+            <button type="button" data-gal-book="${item.serviceId}" class="pink-btn rounded-xl py-1.5 px-2 text-xs font-medium w-full mt-1">
               Записаться
             </button>
           </div>
@@ -922,7 +926,7 @@
       const box = document.getElementById("bookingZoneTabs");
       box.innerHTML = CATEGORIES.map((c) => {
         const active = c.id === state.bookingZone ? "selected" : "";
-        return `<button type="button" data-bzone="${c.id}" class="slot-pill ${active} px-2.5 py-1 rounded-xl text-[11px] font-medium">${c.label}</button>`;
+        return `<button type="button" data-bzone="${c.id}" class="slot-pill ${active} px-2.5 py-1 rounded-xl text-xs font-medium">${c.label}</button>`;
       }).join("");
       box.querySelectorAll("[data-bzone]").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -949,7 +953,7 @@
           <div class="slot-pill ${isSel ? "selected" : ""} w-full px-3 py-2 rounded-xl text-xs flex items-center justify-between gap-2">
             <button type="button" data-add-svc="${item.id}" class="flex-1 text-left min-w-0">
               <div class="truncate font-medium">${isSel ? "✓ " : ""}${escapeHtml(item.name)}</div>
-              <div class="text-[10px] opacity-80">${escapeHtml(item.price)}</div>
+              <div class="text-xs opacity-80">${escapeHtml(item.price)}</div>
             </button>
             <div class="flex items-center gap-1.5 shrink-0">
               ${qty > 0 ? `<button type="button" data-rem-svc="${item.id}" class="w-6 h-6 rounded-lg bg-black/35 border border-pink-200/40 text-pink-100 font-bold flex items-center justify-center">−</button><span class="min-w-[16px] text-center font-semibold">${qty}</span>` : ""}
@@ -994,7 +998,7 @@
         return;
       }
       const chips = bundle.grouped.map((g) => `
-        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-pink-500/20 border border-pink-400/40 text-[11px] text-pink-100">
+        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-pink-500/20 border border-pink-400/40 text-xs text-pink-100">
           ${escapeHtml(g.svc.name)}${g.qty > 1 ? ` ×${g.qty}` : ""}
         </span>
       `).join(" ");
@@ -1006,7 +1010,7 @@
             <span>Стоимость:</span>
             <b>${escapeHtml(bundle.priceText)}</b>
           </div>
-          <div class="text-[11px] text-pink-300/80">Нажми «+», чтобы добавить 2-й такой же прокол или ещё один со скидкой 10% ♡</div>
+          <div class="text-xs text-pink-300/80">Нажми «+», чтобы добавить 2-й такой же прокол или ещё один со скидкой 10% ♡</div>
         `;
       } else {
         const discLabel = bundle.isPair ? "Парная выгода:" : "Скидка 10% (на 2-й и далее):";
@@ -1036,7 +1040,7 @@
             <span>${item.q}</span>
             <i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-pink-300 transition-transform shrink-0"></i>
           </button>
-          <div class="faq-content px-3.5 text-xs text-pink-200/90 leading-relaxed">
+          <div class="faq-content px-3.5 text-sm text-pink-200/90 leading-relaxed">
             <div class="pb-3.5 pt-0.5">${item.a}</div>
           </div>
         </div>
@@ -1064,7 +1068,7 @@
           <div class="text-pink-200">${escapeHtml(b.serviceName)} (${escapeHtml(b.price)}) · Украшение: ${escapeHtml(b.jewelry || "Да")}</div>
           ${b.wishes ? `<div class="text-pink-200/85">Пожелания: ${escapeHtml(b.wishes)}</div>` : ""}
           <div class="text-pink-300/80">Дунаева 10, салон Zevs (чёрная вывеска сбоку здания)</div>
-          <button type="button" data-cancel-id="${b.id}" class="mt-1 text-[11px] text-pink-300 underline">Убрать из списка</button>
+          <button type="button" data-cancel-id="${b.id}" class="mt-1 text-xs text-pink-300 underline">Убрать из списка</button>
         </div>
       `).join("");
 
